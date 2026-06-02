@@ -1,0 +1,121 @@
+:root {
+  color: #151922;
+  background: #f5f7fb;
+  font-family: "Microsoft YaHei", "Segoe UI", system-ui, sans-serif;
+}
+
+body {
+  margin: 0;
+}
+
+button,
+input {
+  font: inherit;
+}
+
+.shell {
+  box-sizing: border-box;
+  min-height: 100vh;
+  padding: 28px;
+}
+
+h1 {
+  margin: 0 0 18px;
+  font-size: 24px;
+  font-weight: 700;
+}
+
+p {
+  margin: 0 0 20px;
+  line-height: 1.6;
+}
+
+form {
+  display: grid;
+  gap: 16px;
+}
+
+label {
+  display: grid;
+  gap: 8px;
+}
+
+label span {
+  font-size: 14px;
+  color: #4a5365;
+}
+
+input {
+  box-sizing: border-box;
+  width: 100%;
+  height: 40px;
+  border: 1px solid #c8cfdd;
+  border-radius: 6px;
+  padding: 0 10px;
+  background: #fff;
+}
+
+input[type="checkbox"] {
+  width: 18px;
+  height: 18px;
+}
+
+.checkbox-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.checkbox-row span {
+  color: #151922;
+}
+
+.actions {
+  display: flex;
+  gap: 12px;
+}
+
+button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  height: 40px;
+  border: 1px solid #c8cfdd;
+  border-radius: 6px;
+  padding: 0 16px;
+  background: #fff;
+  cursor: pointer;
+}
+
+button.primary {
+  border-color: #155eef;
+  background: #155eef;
+  color: #fff;
+}
+
+button:disabled {
+  cursor: not-allowed;
+  opacity: 0.68;
+}
+
+.button-icon {
+  flex: 0 0 auto;
+}
+
+.status {
+  min-height: 20px;
+  color: #4a5365;
+  font-size: 13px;
+}
+
+.countdown {
+  margin-top: -8px;
+  color: #b42318;
+  font-weight: 600;
+}
+
+.error {
+  color: #b42318;
+  font-size: 14px;
+}
